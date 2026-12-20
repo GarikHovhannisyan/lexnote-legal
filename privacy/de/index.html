@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Datenschutzerklärung</h1>
-  <p class="date">Datum des Inkrafttretens: 10. April 2025</p>
+  <p class="date">2026-12-20</p>
 
   <h2>1. Einleitung</h2>
   <p>LexNote („wir", „unser" oder „uns") ist dem Schutz Ihrer Privatsphäre verpflichtet. Diese Datenschutzerklärung erläutert, welche Informationen wir erheben, wie wir sie verwenden und welche Rechte Sie in Bezug auf diese Informationen haben, wenn Sie die mobile Anwendung LexNote nutzen.</p>
@@ -25,7 +25,7 @@
   <ul>
     <li><strong>Kontoinformationen:</strong> E-Mail-Adresse und gehashtes Passwort — niemals im Klartext gespeichert.</li>
     <li><strong>Vokabeldaten:</strong> Wörter, Übersetzungen, Transkriptionen, Notizen, Wissenspunkte und Gruppennamen. Diese Daten werden lokal auf Ihrem Gerät gespeichert und für Pro-Abonnenten mit unseren Servern synchronisiert.</li>
-    <li><strong>Nutzungsdaten:</strong> Synchronisierungs-Zeitstempel für die Delta-Synchronisierung. Wir erheben keine Verhaltensanalysen.</li>
+    <li><strong>Nutzungsdaten:</strong> Synchronisierungs-Zeitstempel für die Delta-Synchronisierung. Wir erheben keine Verhaltensanalysen. Wenn Sie KI-, Übersetzungs-, Audio- oder Bildfunktionen nutzen, zählen wir, wie oft sie verwendet werden (siehe „Kauf-ID und Nutzungszähler“ unten).</li>
     <li><strong>Bilder:</strong> Die Suchanfrage wird an Pixabay gesendet, um wortbezogene Bilder zu finden; Bilder werden ausschließlich als URLs gespeichert, nicht als Dateien.</li>
   </ul>
 
@@ -37,17 +37,23 @@
     <li>In-App-Käufe zu verarbeiten und Abonnements zu validieren.</li>
     <li>Auf Feedback und Support-Anfragen zu antworten.</li>
   </ul>
+  <p><strong>KI-Funktionen, Übersetzung und Audio.</strong> Wenn Sie Übersetzung, Aussprache, Beispielsätze, Satzprüfung, Geschichten oder Wörter aus einem Foto nutzen, sendet die App den nötigen Text (Ihr Wort, dessen Übersetzung, Ihren Satz, die Wörter für die Geschichte oder den auf Ihrem Foto erkannten Text) und die ausgewählten Sprachen an unsere Server. Wir leiten ihn für Übersetzungen an Microsoft Azure, für Audio an Google Cloud und für KI-Funktionen an OpenAI weiter. Ihre Sätze, Geschichten und Fototexte speichern wir nicht auf unseren Servern. Übersetzte Wörter werden in einem gemeinsamen Übersetzungs-Cache gespeichert, der nicht mit Ihnen verknüpft ist. Gespeicherte Beispiele und Geschichten liegen auf Ihrem Gerät; Beispiele können bei Nutzung der Cloud-Synchronisierung synchronisiert werden. KI-Antworten können Fehler enthalten.</p>
+  <p><strong>Fotos, Sprache und Widget.</strong> Fotos, aus denen Sie Wörter hinzufügen, werden auf Ihrem Gerät verarbeitet und nicht hochgeladen. Spracheingaben werden auf Ihrem Gerät erkannt; LexNote nimmt kein Audio auf und sendet keines. Das Widget auf dem Startbildschirm verwendet nur Daten, die auf Ihrem Gerät gespeichert sind.</p>
+  <p><strong>Kauf-ID und Nutzungszähler.</strong> Um Ihr Abonnement zu prüfen und die Nutzung dieser Funktionen zu zählen, sendet die App eine von RevenueCat erzeugte zufällige Kauf-ID an unseren Server. Der Server prüft das Abonnement bei RevenueCat und speichert nur einen nicht umkehrbaren Hash dieser ID zusammen mit Nutzungszählern. Zum Schutz vor Missbrauch speichern wir außerdem einen nicht umkehrbaren Hash Ihrer Netzwerkadresse (IP) mit täglichen Zählern. Diese Einträge enthalten weder Ihren Namen noch Ihre E-Mail-Adresse oder Ihre Texte.</p>
+  <p>Heruntergeladene Wortbilder können auch lokal zwischengespeichert werden. Lokale Dateipfade sind keine übertragbaren Cloud-Bilder.</p>
   <p>Wir verkaufen Ihre persönlichen Daten niemals an Dritte.</p>
 
   <h2>4. Dienste Dritter</h2>
   <ul>
     <li><strong>RevenueCat</strong> — Verwaltung von In-App-Käufen und Abonnements. <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></li>
-    <li><strong>Microsoft Azure Cognitive Services (Translator)</strong> — automatische Wortübersetzung (Pro-Funktion). <a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
-    <li><strong>Google Cloud Text-to-Speech</strong> — Audio-Aussprache von Wörtern (Pro-Funktion); Audio wird lokal zwischengespeichert. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+    <li><strong>Microsoft Azure Cognitive Services (Translator)</strong> — automatische Wortübersetzung (Pro-Funktion mit einigen kostenlosen Versuchen). <a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
+    <li><strong>Google Cloud Text-to-Speech</strong> — Audio-Aussprache von Wörtern und von Geschichten, die Sie anhören (Pro-Funktion mit einigen kostenlosen Versuchen); Audio wird lokal zwischengespeichert. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
     <li><strong>Pixabay</strong> — Bildsuche für Wörter. <a href="https://pixabay.com/service/privacy/">https://pixabay.com/service/privacy/</a></li>
+    <li><strong>OpenAI</strong> — KI-Beispiele, Satzprüfung, Geschichten und Auswahl von Wörtern aus einem Fototext. OpenAI verwendet diese Daten standardmäßig nicht zum Training seiner Modelle und kann sie bis zu 30 Tage aufbewahren, um Missbrauch zu erkennen. <a href="https://openai.com/policies/privacy-policy/">https://openai.com/policies/privacy-policy/</a></li>
+    <li><strong>Google ML Kit</strong> (nur Android) — erkennt Text in Fotos auf Ihrem Gerät. Es kann Geräte- und App-Informationen, Kennungen des Geräts oder der Installation sowie Leistungsdaten zur Diagnose und Nutzungsanalyse an Google senden. Fotos und erkannter Text werden von dieser Funktion nicht an Google gesendet. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   </ul>
 
-  <h2>5. Datenspeicherung und Sicherheit</h2>
+  <h2 id="account-deletion">5. Datenspeicherung und Sicherheit</h2>
   <p>Ihre Vokabeldaten werden lokal über SQLite auf Ihrem Gerät gespeichert. Bei aktivierter Synchronisierung werden Daten über verschlüsselte HTTPS-Verbindungen an unsere Server übertragen. Wir wenden branchenübliche Sicherheitsmaßnahmen an, um Ihre Informationen vor unbefugtem Zugriff, Verlust oder Offenlegung zu schützen.</p>
 
   <h2>6. Ihre Rechte</h2>
@@ -61,7 +67,7 @@
   <p>Um eines dieser Rechte auszuüben, kontaktieren Sie uns unter: <a href="mailto:lexnote.app@gmail.com">lexnote.app@gmail.com</a></p>
 
   <h2>7. Datenspeicherungsdauer</h2>
-  <p>Ihre Daten werden gespeichert, solange Ihr Konto aktiv ist. Wenn Sie Ihr Konto löschen, werden Ihre Daten auf unseren Servern innerhalb von 30 Tagen gelöscht. Lokal auf Ihrem Gerät gespeicherte Daten verbleiben, bis Sie die App deinstallieren.</p>
+  <p>Ihre Daten werden gespeichert, solange Ihr Konto aktiv ist. Wenn Sie Ihr Konto löschen, werden Ihre Daten auf unseren Servern innerhalb von 30 Tagen gelöscht. Lokal auf Ihrem Gerät gespeicherte Daten verbleiben, bis Sie die App deinstallieren. Nutzungszähler werden etwa 13 Monate gespeichert. Der Zähler der einmaligen kostenlosen Versuche wird gespeichert, solange LexNote kostenlose Versuche anbietet. Diese Zähler sind nicht mit Ihrem Konto verknüpft und werden nicht mit ihm gelöscht.</p>
 
   <h2>8. Datenschutz für Minderjährige</h2>
   <p>LexNote richtet sich nicht an Personen unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Wenn Sie vermuten, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns bitte, und wir werden die erforderlichen Schritte unternehmen, um diese Daten zu löschen.</p>

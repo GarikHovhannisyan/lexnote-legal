@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>Gizlilik Politikası</h1>
-  <p class="date">Yürürlük tarihi: 10 Nisan 2025</p>
+  <p class="date">2026-12-20</p>
 
   <h2>1. Giriş</h2>
   <p>LexNote ("biz", "bizim") gizliliğinizi korumaya kararlıdır. Bu Gizlilik Politikası, LexNote mobil uygulamasını kullandığınızda hangi bilgileri topladığımızı, bu bilgileri nasıl kullandığımızı ve bu bilgilerle ilgili haklarınızı açıklamaktadır.</p>
@@ -25,7 +25,7 @@
   <ul>
     <li><strong>Hesap bilgileri:</strong> E-posta adresi ve şifrelenmiş (hash) parola — asla düz metin olarak saklanmaz.</li>
     <li><strong>Kelime verileri:</strong> Kelimeler, çeviriler, transkripsiyonlar, notlar, bilgi puanları ve grup adları. Bu veriler cihazınızda yerel olarak saklanır; Pro aboneler için sunucularımızla senkronize edilir.</li>
-    <li><strong>Kullanım verileri:</strong> Delta senkronizasyonu için kullanılan senkronizasyon zaman damgaları. Davranışsal analiz verisi toplamıyoruz.</li>
+    <li><strong>Kullanım verileri:</strong> Delta senkronizasyonu için kullanılan senkronizasyon zaman damgaları. Davranışsal analiz verisi toplamıyoruz. Yapay zekâ, çeviri, ses veya görsel özelliklerini kullanırsanız bunların kaç kez kullanıldığını sayarız (aşağıdaki “Satın alma kimliği ve kullanım sayaçları” bölümüne bakın).</li>
     <li><strong>Görseller:</strong> Kelimelerle ilişkili görseller bulmak için arama sorgusu Pixabay'e gönderilir; görseller yalnızca URL olarak saklanır, dosya olarak değil.</li>
   </ul>
 
@@ -37,17 +37,23 @@
     <li>Uygulama içi satın alımları işlemek ve abonelikleri doğrulamak.</li>
     <li>Geri bildirim ve destek taleplerine yanıt vermek.</li>
   </ul>
+  <p><strong>Yapay zekâ özellikleri, çeviri ve ses.</strong> Çeviri, telaffuz, örnek cümleler, cümle kontrolü, hikâyeler veya fotoğraftan kelimeler özelliklerini kullandığınızda uygulama gerekli metni (kelimeniz, çevirisi, cümleniz, hikâyenin kelimeleri veya fotoğrafınızda tanınan metin) ve seçilen dilleri sunucularımıza gönderir. Bu metni çeviri için Microsoft Azure’a, ses için Google Cloud’a ve yapay zekâ özellikleri için OpenAI’ye iletiriz. Cümlelerinizi, hikâyelerinizi ve fotoğraf metinlerinizi sunucularımızda saklamayız. Çevrilen kelimeler, sizinle ilişkilendirilmeyen ortak bir çeviri önbelleğinde tutulur. Kaydedilen örnekler ve hikâyeler cihazınızda saklanır; bulut eşitleme kullanıldığında örnekler eşitlenebilir. Yapay zekâ yanıtları hata içerebilir.</p>
+  <p><strong>Fotoğraflar, ses ve widget.</strong> Kelime eklemek için kullandığınız fotoğraflar cihazınızda işlenir ve yüklenmez. Sesli giriş cihazınızda tanınır; LexNote ses kaydetmez veya göndermez. Ana ekran widget’ı yalnızca cihazınızda saklanan verileri kullanır.</p>
+  <p><strong>Satın alma kimliği ve kullanım sayaçları.</strong> Aboneliğinizi doğrulamak ve bu özelliklerin kullanımını saymak için uygulama, RevenueCat tarafından oluşturulan rastgele bir satın alma kimliğini sunucumuza gönderir. Sunucumuz aboneliği RevenueCat üzerinden doğrular ve bu kimliğin yalnızca geri döndürülemez bir özetini (hash) kullanım sayaçlarıyla birlikte saklar. Kötüye kullanımı önlemek için ağ (IP) adresinizin geri döndürülemez bir özetini de günlük sayaçlarla birlikte saklarız. Bu kayıtlar adınızı, e-postanızı veya metinlerinizi içermez.</p>
+  <p>İndirilen kelime görselleri cihazda önbelleğe de alınabilir. Yerel dosya yolları cihazlar arasında aktarılabilen bulut görselleri değildir.</p>
   <p>Kişisel verilerinizi asla üçüncü taraflara satmıyoruz.</p>
 
   <h2>4. Üçüncü Taraf Hizmetler</h2>
   <ul>
     <li><strong>RevenueCat</strong> — Uygulama içi satın alma ve abonelik yönetimi. <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></li>
-    <li><strong>Microsoft Azure Bilişsel Hizmetler (Çevirmen)</strong> — Otomatik kelime çevirisi (Pro özelliği). <a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
-    <li><strong>Google Cloud Metinden Sese</strong> — Kelime sesli telaffuzu (Pro özelliği); ses yerel olarak önbelleğe alınır. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+    <li><strong>Microsoft Azure Bilişsel Hizmetler (Çevirmen)</strong> — Otomatik kelime çevirisi (Pro özelliği, birkaç ücretsiz deneme hakkıyla). <a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
+    <li><strong>Google Cloud Metinden Sese</strong> — Kelimelerin ve dinlediğiniz hikâyelerin sesli telaffuzu (Pro özelliği, birkaç ücretsiz deneme hakkıyla); ses yerel olarak önbelleğe alınır. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
     <li><strong>Pixabay</strong> — Kelime görseli arama. <a href="https://pixabay.com/service/privacy/">https://pixabay.com/service/privacy/</a></li>
+    <li><strong>OpenAI</strong> — yapay zekâ örnekleri, cümle kontrolü, hikâyeler ve fotoğraf metninden kelime seçimi. OpenAI bu verileri varsayılan olarak modellerini eğitmek için kullanmaz ve kötüye kullanımı tespit etmek için 30 güne kadar saklayabilir. <a href="https://openai.com/policies/privacy-policy/">https://openai.com/policies/privacy-policy/</a></li>
+    <li><strong>Google ML Kit</strong> (yalnızca Android) — Fotoğraflardaki metni cihazınızda tanır. Tanılama ve kullanım analizi için Google’a cihaz ve uygulama bilgileri, cihaz veya kurulum kimlikleri ve performans verileri gönderebilir. Bu özellik fotoğrafları veya tanınan metni Google’a göndermez. <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   </ul>
 
-  <h2>5. Veri Depolama ve Güvenlik</h2>
+  <h2 id="account-deletion">5. Veri Depolama ve Güvenlik</h2>
   <p>Kelime verileriniz cihazınızda SQLite aracılığıyla yerel olarak saklanır. Senkronizasyon etkinleştirildiğinde, veriler şifreli HTTPS bağlantıları üzerinden sunucularımıza iletilir. Bilgilerinizi yetkisiz erişim, kayıp veya ifşaya karşı korumak için sektör standardı güvenlik önlemleri uyguluyoruz.</p>
 
   <h2>6. Haklarınız</h2>
@@ -61,7 +67,7 @@
   <p>Bu haklardan herhangi birini kullanmak için bizimle iletişime geçin: <a href="mailto:lexnote.app@gmail.com">lexnote.app@gmail.com</a></p>
 
   <h2>7. Veri Saklama</h2>
-  <p>Verileriniz hesabınız aktif olduğu sürece saklanır. Hesabınızı silmeniz durumunda sunucularımızdaki verileriniz 30 gün içinde silinir. Cihazınızda yerel olarak saklanan veriler, uygulamayı kaldırana kadar cihazınızda kalır.</p>
+  <p>Verileriniz hesabınız aktif olduğu sürece saklanır. Hesabınızı silmeniz durumunda sunucularımızdaki verileriniz 30 gün içinde silinir. Cihazınızda yerel olarak saklanan veriler, uygulamayı kaldırana kadar cihazınızda kalır. Kullanım sayaçları yaklaşık 13 ay saklanır. Tek seferlik ücretsiz denemelerin sayacı, LexNote ücretsiz deneme sunduğu sürece saklanır. Bu sayaçlar hesabınızla ilişkilendirilmez ve hesabınızla birlikte silinmez.</p>
 
   <h2>8. Çocukların Gizliliği</h2>
   <p>LexNote, 13 yaşın altındaki kişilere yönelik değildir. 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamıyoruz. Bir çocuğun bize kişisel bilgi sağladığını düşünüyorsanız lütfen bizimle iletişime geçin; gerekli adımları atarak söz konusu bilgileri sileceğiz.</p>

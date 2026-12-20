@@ -16,14 +16,14 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective date: April 10, 2025 &nbsp;·&nbsp; Last updated: April 10, 2025</p>
+  <p class="date">2026-12-20</p>
 
   <p>LexNote ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information when you use the LexNote mobile application.</p>
 
   <h2>1. Information We Collect</h2>
   <p><strong>Account information.</strong> If you create an account, we collect your email address and a securely hashed password. We never store your password in plain text.</p>
   <p><strong>Vocabulary data.</strong> Words, translations, transcriptions, notes, knowledge scores, and group names you enter are stored locally on your device. If you are a Pro subscriber and have signed in, this data is also synced to our servers.</p>
-  <p><strong>Usage data.</strong> We store sync timestamps to enable delta synchronization. We do not collect behavioral analytics or usage events.</p>
+  <p><strong>Usage data.</strong> We store sync timestamps to enable delta synchronization. We do not collect behavioral analytics. If you use AI, translation, audio or image features, we count how many times they are used (see “Purchase ID and usage counters” below).</p>
   <p><strong>Images.</strong> If you add images to words, the search query is sent to Pixabay (see Third-Party Services below). Images are stored as URLs; no image files are uploaded to our servers.</p>
 
   <h2>2. How We Use Your Information</h2>
@@ -39,15 +39,21 @@
   <p>LexNote integrates the following third-party services. Each operates under its own privacy policy:</p>
   <ul>
     <li><strong>RevenueCat</strong> — processes in-app purchases and subscription management. <a href="https://www.revenuecat.com/privacy">Privacy Policy</a></li>
-    <li><strong>Microsoft Azure Cognitive Services (Translator)</strong> — used for automatic word translation (Pro feature). Words are sent to Azure for translation and are not stored by Microsoft beyond the request. <a href="https://privacy.microsoft.com">Privacy Policy</a></li>
-    <li><strong>Google Cloud Text-to-Speech</strong> — used for audio pronunciation (Pro feature). Words are sent to Google and audio is cached locally on your device. <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
+    <li><strong>Microsoft Azure Cognitive Services (Translator)</strong> — used for automatic word translation (Pro feature, with a few free tries). Words are sent to Azure for translation and are not stored by Microsoft beyond the request. <a href="https://privacy.microsoft.com">Privacy Policy</a></li>
+    <li><strong>Google Cloud Text-to-Speech</strong> — used for audio pronunciation (Pro feature, with a few free tries). Words, and the text of a story you listen to, are sent to Google and audio is cached locally on your device. <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
     <li><strong>Pixabay</strong> — used for word image search. Search queries are sent to Pixabay. <a href="https://pixabay.com/service/privacy/">Privacy Policy</a></li>
+    <li><strong>OpenAI</strong> — used for AI examples, sentence checks, stories and choosing words from photo text. OpenAI does not use this data to train its models by default and may keep it for up to 30 days to detect abuse. <a href="https://openai.com/policies/privacy-policy/">Privacy Policy</a></li>
+    <li><strong>Google ML Kit</strong> (Android only) — recognises text in photos on your device. It may send Google device and app information, identifiers of the device or installation, and performance data for diagnostics and usage analytics. Photos and recognised text are not sent to Google by this feature. <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
   </ul>
+  <p><strong>AI features, translation and audio.</strong> When you use translation, pronunciation, example sentences, sentence checks, stories or words from a photo, the app sends the text needed for the result (your word, its translation, your sentence, the words for the story, or the text recognised in your photo) and the selected languages to our servers. We pass it to Microsoft Azure for translation, to Google Cloud for audio, and to OpenAI for AI features. We do not store your sentences, stories or photo text on our servers. Translated words are kept in a shared translation cache that is not linked to you. Saved examples and stories are stored on your device; examples may be synced when you use cloud sync. AI answers may contain mistakes.</p>
+  <p><strong>Photos, voice and widget.</strong> Photos you use to add words are processed on your device and are not uploaded. Voice input is recognised on your device; LexNote does not record or send audio. The home-screen widget uses only data stored on your device.</p>
+  <p><strong>Purchase ID and usage counters.</strong> To check your subscription and count the use of these features, the app sends our server a random purchase ID created by RevenueCat. Our server checks the subscription with RevenueCat and stores only a one-way hash of this ID with usage counters. To prevent abuse, we also store a one-way hash of your network (IP) address with daily counters. These records do not contain your name, email or texts.</p>
+  <p>Downloaded word images may also be cached locally on your device. Device-local file paths are not portable cloud images.</p>
 
   <h2>4. Data Storage and Security</h2>
   <p>Your vocabulary data is stored locally in an SQLite database on your device. If you use cloud sync, data is transmitted over HTTPS to our servers and stored securely. We use industry-standard measures to protect your data but cannot guarantee absolute security.</p>
 
-  <h2>5. Your Rights</h2>
+  <h2 id="account-deletion">5. Your Rights</h2>
   <p>Depending on your location, you may have the following rights:</p>
   <ul>
     <li><strong>Access:</strong> Request a copy of the data we hold about you</li>
@@ -58,7 +64,7 @@
   <p>To exercise any of these rights, contact us at <a href="mailto:lexnote.app@gmail.com">lexnote.app@gmail.com</a>.</p>
 
   <h2>6. Data Retention</h2>
-  <p>We retain your account and synced data for as long as your account is active. If you delete your account, all associated server-side data is permanently deleted within 30 days. Local data on your device remains until you uninstall the app.</p>
+  <p>We retain your account and synced data for as long as your account is active. If you delete your account, all associated server-side data is permanently deleted within 30 days. Local data on your device remains until you uninstall the app. Usage counters are kept for about 13 months. The counter of one-time free tries is kept for as long as LexNote offers free tries. These counters are not linked to your account and are not deleted with it.</p>
 
   <h2>7. Children's Privacy</h2>
   <p>LexNote is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately.</p>

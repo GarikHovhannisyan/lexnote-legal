@@ -16,7 +16,7 @@
 </head>
 <body>
   <h1>隐私政策</h1>
-  <p class="date">生效日期：2025年4月10日</p>
+  <p class="date">2026-12-20</p>
 
   <h2>1. 简介</h2>
   <p>LexNote（"我们"、"我们的"）致力于保护您的隐私。本隐私政策说明了当您使用 LexNote 移动应用程序时，我们收集哪些信息、如何使用这些信息，以及您对这些信息所拥有的权利。</p>
@@ -25,7 +25,7 @@
   <ul>
     <li><strong>账户信息：</strong>电子邮件地址和经过哈希处理的密码——绝不以明文形式存储。</li>
     <li><strong>词汇数据：</strong>单词、翻译、音标、笔记、掌握度评分和词组名称。这些数据存储在您的设备本地，并为 Pro 订阅用户同步至我们的服务器。</li>
-    <li><strong>使用数据：</strong>用于增量同步（delta sync）的时间戳。我们不收集行为分析数据。</li>
+    <li><strong>使用数据：</strong>用于增量同步（delta sync）的时间戳。我们不收集行为分析数据。如果您使用 AI、翻译、发音或图片功能，我们会统计使用次数（见下文“购买 ID 与使用计数”）。</li>
     <li><strong>图片：</strong>搜索查询会发送至 Pixabay 以查找与单词相关的图片；图片仅以 URL 形式存储，而非文件形式。</li>
   </ul>
 
@@ -37,17 +37,23 @@
     <li>处理应用内购买并验证订阅状态。</li>
     <li>回复反馈和技术支持请求。</li>
   </ul>
+  <p><strong>AI 功能、翻译与发音。</strong> 当您使用翻译、发音、例句、句子批改、故事或从照片添加单词时，应用会将所需文字（您的单词、其翻译、您的句子、故事所用的单词，或从您的照片中识别出的文字）和所选语言发送到我们的服务器。我们会将其转交给 Microsoft Azure（翻译）、Google Cloud（音频）和 OpenAI（AI 功能）。我们不会在服务器上保存您的句子、故事或照片文字。翻译过的单词会保存在不与您关联的共享翻译缓存中。保存的例句和故事存储在您的设备上；使用云同步时，例句可能会同步。AI 的回答可能有误。</p>
+  <p><strong>照片、语音与小组件。</strong> 用于添加单词的照片在您的设备上处理，不会上传。语音输入在您的设备上识别；LexNote 不录音，也不发送音频。主屏幕小组件仅使用存储在您设备上的数据。</p>
+  <p><strong>购买 ID 与使用计数。</strong> 为了核验您的订阅并统计这些功能的使用次数，应用会向我们的服务器发送由 RevenueCat 生成的随机购买 ID。服务器向 RevenueCat 核验订阅，并且只保存该 ID 的不可逆哈希值和使用计数。为防止滥用，我们还会保存您的网络（IP）地址的不可逆哈希值及每日计数。这些记录不包含您的姓名、电子邮件或文字内容。</p>
+  <p>下载的单词图片也可能缓存在设备上。本地文件路径不是可在设备间同步的云端图片。</p>
   <p>我们绝不会将您的个人数据出售给第三方。</p>
 
   <h2>4. 第三方服务</h2>
   <ul>
     <li><strong>RevenueCat</strong> — 应用内购买及订阅管理。<a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></li>
-    <li><strong>Microsoft Azure 认知服务（翻译）</strong> — 单词自动翻译（Pro 功能）。<a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
-    <li><strong>Google Cloud 文字转语音</strong> — 单词音频发音（Pro 功能）；音频缓存存储在本地。<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+    <li><strong>Microsoft Azure 认知服务（翻译）</strong> — 单词自动翻译（Pro 功能，可免费试用几次）。<a href="https://privacy.microsoft.com">https://privacy.microsoft.com</a></li>
+    <li><strong>Google Cloud 文字转语音</strong> — 单词以及您收听的故事的音频发音（Pro 功能，可免费试用几次）；音频缓存存储在本地。<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
     <li><strong>Pixabay</strong> — 单词图片搜索。<a href="https://pixabay.com/service/privacy/">https://pixabay.com/service/privacy/</a></li>
+    <li><strong>OpenAI</strong> — 用于 AI 例句、句子批改、故事以及从照片文字中挑选单词。默认情况下，OpenAI 不会使用这些数据训练其模型，并可能为检测滥用而保留最长 30 天。<a href="https://openai.com/policies/privacy-policy/">https://openai.com/policies/privacy-policy/</a></li>
+    <li><strong>Google ML Kit</strong> （仅限 Android）— 在您的设备上识别照片中的文字。它可能会向 Google 发送设备和应用信息、设备或安装标识符以及性能数据，用于诊断和使用情况分析。此功能不会将照片或识别出的文字发送给 Google。<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
   </ul>
 
-  <h2>5. 数据存储与安全</h2>
+  <h2 id="account-deletion">5. 数据存储与安全</h2>
   <p>您的词汇数据通过 SQLite 存储在您的设备本地。启用同步后，数据将通过加密的 HTTPS 连接传输至我们的服务器。我们采用行业标准的安全措施，以保护您的信息免遭未授权访问、丢失或泄露。</p>
 
   <h2>6. 您的权利</h2>
@@ -61,7 +67,7 @@
   <p>如需行使上述任何权利，请联系我们：<a href="mailto:lexnote.app@gmail.com">lexnote.app@gmail.com</a></p>
 
   <h2>7. 数据保留</h2>
-  <p>您的数据在账户有效期内保留。如果您删除账户，您在我们服务器上的数据将在 30 天内被清除。存储在您设备本地的数据将保留至您卸载应用为止。</p>
+  <p>您的数据在账户有效期内保留。如果您删除账户，您在我们服务器上的数据将在 30 天内被清除。存储在您设备本地的数据将保留至您卸载应用为止。使用计数保留约 13 个月。一次性免费试用的计数会在 LexNote 提供免费试用期间一直保留。这些计数不与您的账户关联，也不会随账户一起删除。</p>
 
   <h2>8. 儿童隐私</h2>
   <p>LexNote 不面向 13 岁以下的用户。我们不会有意收集 13 岁以下儿童的个人信息。如果您认为儿童向我们提供了个人信息，请联系我们，我们将采取必要措施删除相关信息。</p>
